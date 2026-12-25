@@ -1,5 +1,8 @@
 # Biotechnology & Computational Biology References
 
+[![CI](https://github.com/nbajpai-code/biot/actions/workflows/ci.yml/badge.svg)](https://github.com/nbajpai-code/biot/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/nbajpai-code/biot)](https://github.com/nbajpai-code/biot/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+
 > A curated collection of resources for Biotechnology, Bioinformatics, Synthetic Biology, CRISPR, and AI in Drug Discovery.
 
 ---
