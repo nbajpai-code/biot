@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biot-toolkit"
+version = "1.0.0"
+description = "Zero-dependency Biotechnology, CRISPR-Cas9 sgRNA & ADMET drug-likeness toolkit"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Niraj Bajpai"}]
+keywords = ["biotechnology", "bioinformatics", "crispr", "admet", "drug-discovery"]
+
+[project.scripts]
+biot-cli = "biot_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["biot_toolkit*"]
